@@ -1,0 +1,7 @@
+{
+  "name": "SelviaMobilePosts",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
